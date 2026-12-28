@@ -7,5 +7,5 @@ variable "prefix" {
 variable "pet_length" {
   type        = number
   description = "Numero di parole"
-  default     = 2
+  default     = 3
 }
